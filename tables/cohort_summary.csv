@@ -1,0 +1,5 @@
+group,n,age median [IQR],male,BMI median [IQR],BMI missing,CRP median (mg/L),CRP missing,WBC missing
+Control_Healthy,21,47 [38-51],14 (67%),24.2 [23.0-26.6],0,,21,21
+Control_OtherIllness,24,54 [38-61],16 (67%),24.7 [21.0-25.6],5,19.6,4,0
+Disease_Mild,24,41 [33-46],18 (75%),24.5 [21.8-26.7],0,6.025,0,0
+Disease_Severe,17,54 [47-62],11 (65%),24.6 [23.9-25.9],1,31.0,0,0

@@ -1,0 +1,6 @@
+protein,"passes, Severe vs Mild","worst q, Severe vs Mild","passes, Severe vs Other illness","worst q, Severe vs Other illness",joint q,sickness share,95% interval
+F5,41 of 41,0.025,41 of 41,0.0,0.031,2%,-32% to 31%
+HRG,41 of 41,0.025,41 of 41,0.002,0.031,30%,9% to 50%
+C6,41 of 41,0.046,41 of 41,0.001,0.05,28%,5% to 51%
+APCS,36 of 41,0.065,41 of 41,0.0,0.093,11%,-20% to 36%
+ORM2,32 of 41,0.08,41 of 41,0.034,0.108,26%,-28% to 73%
